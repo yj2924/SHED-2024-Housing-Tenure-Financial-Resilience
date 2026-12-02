@@ -1,0 +1,5 @@
+"Specification","OR","CI","SE of log OR","SE / main SE"
+"Naive: unweighted, independent","0.51","[0.46, 0.57]","0.0551","0.91"
+"Design-based (main specification)","0.53","[0.47, 0.60]","0.0606","1.00"
+"Design-based, SEs clustered by state","0.53","[0.48, 0.59]","0.0516","0.85"
+"Design-based, + region and metro","0.52","[0.46, 0.59]","0.0616","1.02"

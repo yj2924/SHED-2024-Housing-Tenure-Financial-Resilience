@@ -1,0 +1,4 @@
+"Measure","Estimate_95CI"
+"Risk difference (Renter - Owner)","-0.337 [-0.358, -0.316]"
+"Risk ratio (Renter / Owner)","0.551 [0.526, 0.578]"
+"Odds ratio (Renter vs Owner)","0.234 [0.213, 0.257]"
