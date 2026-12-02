@@ -1,0 +1,2 @@
+"model","gap_pp","replicates","bootstrap_se_pp","percentile_lower_pp","percentile_upper_pp","CI_excludes_zero"
+"M5 + wealth proxies",-7.47245842476866,2000,1.01395798872503,-9.5377735478509,-5.47894100119034,TRUE
