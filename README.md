@@ -11,6 +11,8 @@ report, together with the aggregate results and figures it produces.
 ## Contents
 
 - `SHED_Group4_Complete_Analysis.R`: one script with all project code (Parts 0-6 below)
+- `render_report_figures.R`: redraws the report figures from the result tables alone
+- `README.txt`: plain-text reproduction instructions
 - `results/`: aggregate result tables written by the script (CSV)
 - `results/eda_tables/`: tables from the exploratory data analysis
 - `figures/`: figures used in the report
@@ -38,11 +40,15 @@ unzip `public2024.csv` (12,295 rows, 751 fields, MD5 `d8788b7df7d47acf769f149937
 ## How to run
 
 Requires R (tested with R 4.3 and 4.5) and the packages `survey`, `dplyr`, `tidyr`,
-`ggplot2` and `scales`.
+`ggplot2`, `scales` and `splines`.
 
 ```sh
-Rscript SHED_Group4_Complete_Analysis.R /path/to/public2024.csv results
+Rscript SHED_Group4_Complete_Analysis.R public2024.csv results
+Rscript render_report_figures.R results results/figures
 ```
+
+The second command needs only the result tables and redraws the adjustment, bootstrap,
+age, sensitivity and balance figures.
 
 The full run takes about 25 minutes (it includes several 2,000-replicate bootstraps and 20
 repeated five-fold cross-validations). On macOS or Linux, setting `SHED_WORKERS=2` runs the
